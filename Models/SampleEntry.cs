@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 
-namespace Contentstack.SampleConsole;
+namespace Contentstack.SampleConsole.Models;
 
 /// <summary>
 /// Entry model that preserves all independent fields from the API.

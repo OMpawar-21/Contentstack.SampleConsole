@@ -3,7 +3,7 @@ using Contentstack.Core.Models;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 
-namespace Contentstack.SampleConsole;
+namespace Contentstack.SampleConsole.Models;
 
 /// <summary>
 /// Entry model with reference field(s) expanded and all independent fields preserved.
